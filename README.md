@@ -60,6 +60,10 @@ MAX_RETRIES=3
 RETRY_DELAY_MS=1000
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/jwaxman19-qlik-mcp).
+
 ## Usage with Docker
 
 You can also run this MCP server using Docker:
